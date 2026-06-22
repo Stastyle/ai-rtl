@@ -1,0 +1,14 @@
+# IDE / editor
+.claude/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MCP tool descriptors (local Cursor config)
+mcps/
+
+# Logs
+*.log

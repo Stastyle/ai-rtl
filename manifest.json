@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "AI RTL",
+  "version": "1.0",
+  "description": "Align AI chat messages to right-to-left (Gemini, Claude, ChatGPT)",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gemini RTL"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*",
+        "https://claude.ai/*",
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
