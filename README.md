@@ -33,7 +33,7 @@ A Chrome extension that aligns AI chat messages to right-to-left (RTL) layout on
 1. Click the **AI RTL** extension icon in your browser toolbar
 2. Click **Enable RTL** to turn on right-to-left layout
 3. Click **Disable RTL** to turn it off
-
+4. If needed - refresh the page.
 Your preference is saved automatically and applied across all supported sites.
 
 ## Project Structure
